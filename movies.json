@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "6e4f",
+      "title": "lala",
+      "genre": "horror",
+      "year": 2003
+    },
+    {
+      "id": "f302",
+      "title": "herald",
+      "genre": "sci-fi",
+      "year": 2025
+    }
+  ]
+}
